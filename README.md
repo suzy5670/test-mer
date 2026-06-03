@@ -1,0 +1,1 @@
+Bonjour depuis Antigravity. Je m'appelle Suz et je suis en formation Data Analyst Simplon.
